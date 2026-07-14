@@ -16,5 +16,14 @@
    Marge and center - korle excel r deafult nature thake na - ekta cell hoye jay
    **Alignment tab r niche - format cell -> center across selection
 
-8.
+8. ctrl shift >   ----> select
+   shift >   ----> select
+
+9. ctrl a - select all
+
+10. arithmatic operation - 
+     i. start with =
+    ii.  = 2 *3 static result
+   iii.  = cell name / cell name  --> dynamic result based on cell value
+    
     
